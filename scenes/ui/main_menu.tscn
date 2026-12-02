@@ -7,17 +7,18 @@
 [node name="MainMenuScreen" type="Node2D" unique_id=1066546384]
 
 [node name="WoodTabletop" type="TextureRect" parent="." unique_id=285440352]
-offset_left = 640.86017
-offset_top = 123.0
-offset_right = 1284.8601
-offset_bottom = 764.4244
+modulate = Color(1.9754877, 1.9754877, 1.9754877, 1)
+offset_left = 640.0
+offset_top = -37.0
+offset_right = 1284.0
+offset_bottom = 604.4244
 rotation = 1.5707964
 texture = ExtResource("2_eina6")
 
 [node name="HeroImage" type="TextureRect" parent="." unique_id=2055887941]
-offset_top = -38.0
+offset_top = -29.0
 offset_right = 640.0
-offset_bottom = 267.0
+offset_bottom = 276.0
 texture = ExtResource("1_yei5s")
 expand_mode = 1
 
