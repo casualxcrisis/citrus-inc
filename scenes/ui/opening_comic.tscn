@@ -1,6 +1,9 @@
 [gd_scene format=3 uid="uid://dgjbj6gjkfcpo"]
 
 [ext_resource type="Script" uid="uid://d2yt7f8uev3mm" path="res://assets/scripts/screens/opening_comic.gd" id="1_lxja4"]
+[ext_resource type="FontFile" uid="uid://dqm0auf56xh1w" path="res://assets/UI/GravityBold8.ttf" id="2_lo22u"]
+[ext_resource type="Texture2D" uid="uid://b0jnarxbglt14" path="res://assets/UI/player_badge.png" id="2_nuv4j"]
+[ext_resource type="FontFile" uid="uid://cmdyooc2xiatl" path="res://assets/UI/GravityRegular5.ttf" id="3_t8i0d"]
 
 [node name="OpeningComic" type="Node2D" unique_id=1066546384]
 script = ExtResource("1_lxja4")
@@ -17,13 +20,43 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = 201.0
-offset_top = 130.0
-offset_right = 480.08496
-offset_bottom = 180.63
+offset_left = 244.0
+offset_top = 38.0
+offset_right = 600.0
+offset_bottom = 100.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_font_sizes/normal_font_size = 33
+theme_override_constants/line_separation = 5
+theme_override_fonts/normal_font = ExtResource("2_lo22u")
+theme_override_font_sizes/normal_font_size = 22
 bbcode_enabled = true
-text = "[wave freq=4.0]OPENING COMIC[/wave]"
+text = "You've been called in early!"
+horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="." unique_id=177985723]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 243.0
+offset_top = 113.0
+offset_right = 594.0
+offset_bottom = 287.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/line_separation = 8
+theme_override_fonts/normal_font = ExtResource("3_t8i0d")
+theme_override_font_sizes/normal_font_size = 18
+bbcode_enabled = true
+text = "Get on that scooter, and get out there!
+
+[wave freq=4.0]ITS CLEMENTIME ![/wave]"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PlayerBadge" type="Sprite2D" parent="." unique_id=213270928]
+position = Vector2(119, 162)
+scale = Vector2(0.30128205, 0.30128205)
+texture = ExtResource("2_nuv4j")
