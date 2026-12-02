@@ -4,13 +4,10 @@
 [ext_resource type="Texture2D" uid="uid://dhphj2uwxnqwu" path="res://assets/art/tiles/tileset_1.png" id="3_7cnqw"]
 [ext_resource type="PackedScene" uid="uid://b7kymm6g3fhno" path="res://scenes/obstacles/car.tscn" id="4_p55eh"]
 [ext_resource type="PackedScene" uid="uid://cxhioekjgf8e0" path="res://scenes/pickups/buddha_hand.tscn" id="5_v5uc0"]
-[ext_resource type="PackedScene" uid="uid://dq5svhf884ig5" path="res://scenes/obstacles/femjogger.tscn" id="10_jbx0d"]
+[ext_resource type="PackedScene" uid="uid://iqpocu10yp6f" path="res://scenes/obstacles/businessdude.tscn" id="6_v5uc0"]
 
 [node name="TerrainSection1" type="Node2D" unique_id=443707818]
 script = ExtResource("1_2juy7")
-
-[node name="Pedestrian" parent="." unique_id=287323599 instance=ExtResource("10_jbx0d")]
-position = Vector2(653, 11)
 
 [node name="Tileset1" type="Sprite2D" parent="." unique_id=1502253524]
 z_index = -100
@@ -22,3 +19,6 @@ position = Vector2(237, 744)
 
 [node name="BuddhaHand" parent="." unique_id=880516284 instance=ExtResource("5_v5uc0")]
 position = Vector2(407, 781)
+
+[node name="BusinessDude" parent="." unique_id=911850586 instance=ExtResource("6_v5uc0")]
+position = Vector2(0, 20)

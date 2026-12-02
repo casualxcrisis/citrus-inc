@@ -1,0 +1,21 @@
+extends CharacterBody2D
+
+func _ready() -> void:
+	%BusinessDude.play("run")
+
+func _process(delta: float) -> void:
+	if Global.ped_bool:
+		velocity.x = 250
+		move_and_slide()
+		
+		
+		
+
+
+func _on_kil_zone_body_entered(body: Node2D) -> void:
+	if body.is_in_group("player"):
+		%BusinessDude.play("hit")
+		Global.ped_bool = false
+		await get_tree().create_timer(1.3).timeout
+		self.queue_free()
+		

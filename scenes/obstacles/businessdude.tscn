@@ -1,0 +1,152 @@
+[gd_scene format=3 uid="uid://iqpocu10yp6f"]
+
+[ext_resource type="Script" uid="uid://bpqoby57rxsbt" path="res://assets/scripts/system/businessdude.gd" id="1_rv25a"]
+[ext_resource type="Texture2D" uid="uid://dmfu8nh5jbjlf" path="res://assets/art/humanos/executivo/executivo_bitten.png" id="2_rv25a"]
+[ext_resource type="Texture2D" uid="uid://bogbvtug1xfly" path="res://assets/art/humanos/executivo/executivo_run.png" id="3_wpsmq"]
+[ext_resource type="PackedScene" uid="uid://tq5qk5qbbhqv" path="res://scenes/obstacles/pedestrian_trigger.tscn" id="4_jbcq4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h6j37"]
+size = Vector2(22, 31)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l5v5u"]
+atlas = ExtResource("2_rv25a")
+region = Rect2(0, 0, 68, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jbcq4"]
+atlas = ExtResource("2_rv25a")
+region = Rect2(68, 0, 68, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qaex8"]
+atlas = ExtResource("2_rv25a")
+region = Rect2(136, 0, 68, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_acqjs"]
+atlas = ExtResource("2_rv25a")
+region = Rect2(204, 0, 68, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ra07e"]
+atlas = ExtResource("2_rv25a")
+region = Rect2(272, 0, 68, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i4kgt"]
+atlas = ExtResource("2_rv25a")
+region = Rect2(340, 0, 68, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w767w"]
+atlas = ExtResource("3_wpsmq")
+region = Rect2(0, 0, 68, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yi21s"]
+atlas = ExtResource("3_wpsmq")
+region = Rect2(68, 0, 68, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4mee8"]
+atlas = ExtResource("3_wpsmq")
+region = Rect2(136, 0, 68, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d1kfx"]
+atlas = ExtResource("3_wpsmq")
+region = Rect2(204, 0, 68, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n3xie"]
+atlas = ExtResource("3_wpsmq")
+region = Rect2(272, 0, 68, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ijui7"]
+atlas = ExtResource("3_wpsmq")
+region = Rect2(340, 0, 68, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_okah7"]
+atlas = ExtResource("3_wpsmq")
+region = Rect2(408, 0, 68, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wbp4o"]
+atlas = ExtResource("3_wpsmq")
+region = Rect2(476, 0, 68, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_kps3k"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l5v5u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jbcq4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qaex8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_acqjs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ra07e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i4kgt")
+}],
+"loop": 1,
+"name": &"hit",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w767w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yi21s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4mee8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d1kfx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n3xie")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ijui7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_okah7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wbp4o")
+}],
+"loop": 1,
+"name": &"run",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kps3k"]
+size = Vector2(22, 31)
+
+[node name="BusinessDude" type="CharacterBody2D" unique_id=287323599 groups=["pedestrian"]]
+collision_layer = 4
+collision_mask = 4
+script = ExtResource("1_rv25a")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1977593116]
+position = Vector2(160, 0.5)
+shape = SubResource("RectangleShape2D_h6j37")
+
+[node name="BusinessDude" type="AnimatedSprite2D" parent="." unique_id=1977920399]
+unique_name_in_owner = true
+position = Vector2(153, 0)
+sprite_frames = SubResource("SpriteFrames_kps3k")
+animation = &"run"
+frame_progress = 0.558109
+
+[node name="KilZone" type="Area2D" parent="." unique_id=1156496189]
+position = Vector2(153, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="KilZone" unique_id=1708759898]
+position = Vector2(7, 0.5)
+shape = SubResource("RectangleShape2D_kps3k")
+debug_color = Color(0.93277764, 0.15270773, 0.5282647, 0.41960785)
+
+[node name="PedestrianTrigger" parent="." unique_id=1081678394 instance=ExtResource("4_jbcq4")]
+position = Vector2(0, 307)
+
+[connection signal="body_entered" from="KilZone" to="." method="_on_kil_zone_body_entered"]
