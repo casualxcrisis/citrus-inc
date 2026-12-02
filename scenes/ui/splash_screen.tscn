@@ -1,29 +1,28 @@
 [gd_scene format=3 uid="uid://bepputyfmd8l2"]
 
-[ext_resource type="Script" uid="uid://duen7cpl2nvnq" path="res://assets/scripts/screens/splash_screen.gd" id="1_yei5s"]
+[ext_resource type="Texture2D" uid="uid://vba5pr6vwff7" path="res://assets/UI/title_screen-banner.png" id="1_yei5s"]
+[ext_resource type="Texture2D" uid="uid://m10d704ffx8f" path="res://assets/art/wood_texture_full_screen.png" id="2_eina6"]
+[ext_resource type="Texture2D" uid="uid://b0jnarxbglt14" path="res://assets/UI/player_badge.png" id="2_m0ilf"]
 
-[node name="SplashScreen" type="Node2D" unique_id=1066546384]
-script = ExtResource("1_yei5s")
+[node name="MainMenuScreen" type="Node2D" unique_id=1066546384]
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=859078563]
-offset_right = 40.0
-offset_bottom = 40.0
-scale = Vector2(16.221666, 8.219999)
-color = Color(0, 0, 0, 1)
+[node name="HeroImage" type="TextureRect" parent="." unique_id=2055887941]
+offset_top = -38.0
+offset_right = 640.0
+offset_bottom = 238.0
+texture = ExtResource("1_yei5s")
+expand_mode = 1
 
-[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=933213138]
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = 201.0
-offset_top = 130.0
-offset_right = 480.08496
-offset_bottom = 180.63
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_font_sizes/normal_font_size = 33
-bbcode_enabled = true
-text = "[wave freq=4.0]SPLASH SCREEN[/wave]"
-vertical_alignment = 1
+[node name="WoodTabletop" type="TextureRect" parent="." unique_id=285440352]
+offset_left = 637.10364
+offset_top = 123.0
+offset_right = 1281.1036
+offset_bottom = 760.66785
+rotation = 1.5707964
+texture = ExtResource("2_eina6")
+
+[node name="PlayerBadge" type="Sprite2D" parent="." unique_id=1342771759]
+position = Vector2(91.99999, 224)
+rotation = -0.35685337
+scale = Vector2(0.2244318, 0.21190475)
+texture = ExtResource("2_m0ilf")

@@ -24,7 +24,6 @@ func  _physics_process(delta: float) -> void:
 	if Global.mult_bool:
 		_mult_buffer()
 	move_and_slide()
-	print(Global.mult_bool)
 	## animation stuff
 	var current_mouse_angle = vel.angle()
 	
@@ -83,7 +82,11 @@ func _on_animated_sprite_2d_animation_finished():
 
 ##Sets a timeout for how long the buddha buff is active
 func _buddha_buffer():
+	%HitArea.set_collision_layer_value(3, false)
+	%HitArea.set_collision_mask_value(3, false)
 	await get_tree().create_timer(10).timeout
+	%HitArea.set_collision_layer_value(3, true)
+	%HitArea.set_collision_mask_value(3, true)
 	Global.buddha_bool = false 
 ##Sets timeout for how long the score multiplier is active
 func _mult_buffer():
