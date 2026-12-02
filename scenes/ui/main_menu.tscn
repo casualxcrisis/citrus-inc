@@ -6,23 +6,23 @@
 
 [node name="MainMenuScreen" type="Node2D" unique_id=1066546384]
 
-[node name="HeroImage" type="TextureRect" parent="." unique_id=2055887941]
-offset_top = -38.0
-offset_right = 640.0
-offset_bottom = 238.0
-texture = ExtResource("1_yei5s")
-expand_mode = 1
-
 [node name="WoodTabletop" type="TextureRect" parent="." unique_id=285440352]
-offset_left = 637.10364
+offset_left = 640.86017
 offset_top = 123.0
-offset_right = 1281.1036
-offset_bottom = 760.66785
+offset_right = 1284.8601
+offset_bottom = 764.4244
 rotation = 1.5707964
 texture = ExtResource("2_eina6")
 
+[node name="HeroImage" type="TextureRect" parent="." unique_id=2055887941]
+offset_top = -38.0
+offset_right = 640.0
+offset_bottom = 267.0
+texture = ExtResource("1_yei5s")
+expand_mode = 1
+
 [node name="PlayerBadge" type="Sprite2D" parent="." unique_id=1342771759]
-position = Vector2(91.99999, 224)
+position = Vector2(93.00001, 248.00003)
 rotation = -0.35685337
 scale = Vector2(0.2244318, 0.21190475)
 texture = ExtResource("2_m0ilf")
