@@ -6,7 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://tq5qk5qbbhqv" path="res://scenes/obstacles/pedestrian_trigger.tscn" id="4_jbcq4"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_h6j37"]
-size = Vector2(22, 31)
+size = Vector2(15, 37)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_l5v5u"]
 atlas = ExtResource("2_rv25a")
@@ -120,7 +120,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_kps3k"]
-size = Vector2(22, 31)
+size = Vector2(20, 48)
 
 [node name="BusinessDude" type="CharacterBody2D" unique_id=287323599 groups=["pedestrian"]]
 collision_layer = 4
@@ -128,12 +128,13 @@ collision_mask = 4
 script = ExtResource("1_rv25a")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1977593116]
-position = Vector2(160, 0.5)
+position = Vector2(158.5, 3.5)
 shape = SubResource("RectangleShape2D_h6j37")
 
 [node name="BusinessDude" type="AnimatedSprite2D" parent="." unique_id=1977920399]
 unique_name_in_owner = true
 position = Vector2(153, 0)
+scale = Vector2(1.725, 1.725)
 sprite_frames = SubResource("SpriteFrames_kps3k")
 animation = &"run"
 frame_progress = 0.558109
@@ -142,11 +143,11 @@ frame_progress = 0.558109
 position = Vector2(153, 0)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="KilZone" unique_id=1708759898]
-position = Vector2(7, 0.5)
+position = Vector2(5, 5)
 shape = SubResource("RectangleShape2D_kps3k")
 debug_color = Color(0.93277764, 0.15270773, 0.5282647, 0.41960785)
 
 [node name="PedestrianTrigger" parent="." unique_id=1081678394 instance=ExtResource("4_jbcq4")]
-position = Vector2(0, 307)
+position = Vector2(0, 410)
 
 [connection signal="body_entered" from="KilZone" to="." method="_on_kil_zone_body_entered"]
