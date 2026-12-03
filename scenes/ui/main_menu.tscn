@@ -1,8 +1,20 @@
 [gd_scene format=3 uid="uid://bepputyfmd8l2"]
 
+[ext_resource type="Script" uid="uid://6ir4xrfxqal0" path="res://scenes/ui/main_menu.gd" id="1_uhagc"]
 [ext_resource type="Texture2D" uid="uid://vba5pr6vwff7" path="res://assets/UI/title_screen-banner.png" id="1_yei5s"]
+[ext_resource type="FontFile" uid="uid://dqm0auf56xh1w" path="res://assets/UI/GravityBold8.ttf" id="2_m1kxf"]
+[ext_resource type="Script" uid="uid://q78iibt04ayn" path="res://scenes/ui/play_button.gd" id="3_uhagc"]
+[ext_resource type="Texture2D" uid="uid://c7prdtf3qqem3" path="res://assets/UI/brown_brackets.png" id="3_x2yvf"]
+[ext_resource type="Texture2D" uid="uid://dxadsoybckhp3" path="res://assets/UI/light_brown_brackets.png" id="4_uhagc"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_f1xjs"]
+bg_color = Color(1, 0.98039216, 0.50980395, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wb0q5"]
+bg_color = Color(1, 0.98039216, 0.50980395, 1)
 
 [node name="MainMenuScreen" type="Node2D" unique_id=1066546384]
+script = ExtResource("1_uhagc")
 
 [node name="HeroImage" type="TextureRect" parent="." unique_id=2055887941]
 z_index = 100
@@ -11,6 +23,7 @@ offset_right = 640.0
 offset_bottom = 316.0
 texture = ExtResource("1_yei5s")
 expand_mode = 1
+metadata/_edit_use_anchors_ = true
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=647267032]
 layer = -100
@@ -23,3 +36,160 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.61960787, 0.9372549, 0.45490196, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1927294019]
+offset_left = 231.0
+offset_top = 203.0
+offset_right = 415.0
+offset_bottom = 327.0
+theme_override_constants/separation = 10
+
+[node name="play_button" type="Button" parent="VBoxContainer" unique_id=1703062916]
+custom_minimum_size = Vector2(60, 25)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5019608, 0.30980393, 0.30980393, 1)
+theme_override_colors/font_hover_color = Color(0.3529412, 0.20392157, 0.20392157, 1)
+theme_override_constants/h_separation = 4
+theme_override_fonts/font = ExtResource("2_m1kxf")
+theme_override_styles/normal = SubResource("StyleBoxFlat_f1xjs")
+theme_override_styles/hover = SubResource("StyleBoxFlat_wb0q5")
+text = "Play"
+script = ExtResource("3_uhagc")
+
+[node name="Normal" type="NinePatchRect" parent="VBoxContainer/play_button" unique_id=908410987]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -4.0
+offset_top = -5.5
+offset_right = 4.0
+offset_bottom = 4.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_x2yvf")
+patch_margin_left = 13
+patch_margin_top = 13
+patch_margin_right = 13
+patch_margin_bottom = 13
+
+[node name="Hover" type="NinePatchRect" parent="VBoxContainer/play_button" unique_id=992839519]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -4.0
+offset_top = -5.5
+offset_right = 4.0
+offset_bottom = 4.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_uhagc")
+patch_margin_left = 13
+patch_margin_top = 13
+patch_margin_right = 13
+patch_margin_bottom = 13
+
+[node name="how_button" type="Button" parent="VBoxContainer" unique_id=1769595450]
+custom_minimum_size = Vector2(60, 25)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5019608, 0.30980393, 0.30980393, 1)
+theme_override_colors/font_hover_color = Color(0.3529412, 0.20392157, 0.20392157, 1)
+theme_override_constants/h_separation = 4
+theme_override_fonts/font = ExtResource("2_m1kxf")
+theme_override_styles/normal = SubResource("StyleBoxFlat_f1xjs")
+theme_override_styles/hover = SubResource("StyleBoxFlat_wb0q5")
+text = "How to Play"
+script = ExtResource("3_uhagc")
+
+[node name="Normal" type="NinePatchRect" parent="VBoxContainer/how_button" unique_id=1689551716]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -4.0
+offset_top = -5.5
+offset_right = 4.0
+offset_bottom = 4.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_x2yvf")
+patch_margin_left = 13
+patch_margin_top = 13
+patch_margin_right = 13
+patch_margin_bottom = 13
+
+[node name="Hover" type="NinePatchRect" parent="VBoxContainer/how_button" unique_id=1577914585]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -4.0
+offset_top = -5.5
+offset_right = 4.0
+offset_bottom = 4.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_uhagc")
+patch_margin_left = 13
+patch_margin_top = 13
+patch_margin_right = 13
+patch_margin_bottom = 13
+
+[node name="exit_button" type="Button" parent="VBoxContainer" unique_id=671389892]
+custom_minimum_size = Vector2(60, 25)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5019608, 0.30980393, 0.30980393, 1)
+theme_override_colors/font_hover_color = Color(0.3529412, 0.20392157, 0.20392157, 1)
+theme_override_constants/h_separation = 4
+theme_override_fonts/font = ExtResource("2_m1kxf")
+theme_override_styles/normal = SubResource("StyleBoxFlat_f1xjs")
+theme_override_styles/hover = SubResource("StyleBoxFlat_wb0q5")
+text = "Exit"
+script = ExtResource("3_uhagc")
+
+[node name="Normal" type="NinePatchRect" parent="VBoxContainer/exit_button" unique_id=1455615340]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -4.0
+offset_top = -5.5
+offset_right = 4.0
+offset_bottom = 4.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_x2yvf")
+patch_margin_left = 13
+patch_margin_top = 13
+patch_margin_right = 13
+patch_margin_bottom = 13
+
+[node name="Hover" type="NinePatchRect" parent="VBoxContainer/exit_button" unique_id=1330619847]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -4.0
+offset_top = -5.5
+offset_right = 4.0
+offset_bottom = 4.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_uhagc")
+patch_margin_left = 13
+patch_margin_top = 13
+patch_margin_right = 13
+patch_margin_bottom = 13
+
+[connection signal="pressed" from="VBoxContainer/play_button" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/play_button" to="VBoxContainer/play_button" method="_on_pressed"]
+[connection signal="pressed" from="VBoxContainer/how_button" to="." method="_on_how_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/how_button" to="VBoxContainer/how_button" method="_on_pressed"]
+[connection signal="pressed" from="VBoxContainer/exit_button" to="." method="_on_exit_button_pressed"]
