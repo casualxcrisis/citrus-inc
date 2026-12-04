@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://6ir4xrfxqal0" path="res://scenes/ui/main_menu.gd" id="1_uhagc"]
 [ext_resource type="Texture2D" uid="uid://vba5pr6vwff7" path="res://assets/UI/title_screen-banner.png" id="1_yei5s"]
 [ext_resource type="FontFile" uid="uid://dqm0auf56xh1w" path="res://assets/UI/GravityBold8.ttf" id="2_m1kxf"]
+[ext_resource type="Shader" uid="uid://dxtmsrujrl8vv" path="res://assets/shaders/crt.gdshader" id="3_btxxm"]
 [ext_resource type="Script" uid="uid://q78iibt04ayn" path="res://scenes/ui/play_button.gd" id="3_uhagc"]
 [ext_resource type="Texture2D" uid="uid://c7prdtf3qqem3" path="res://assets/UI/brown_brackets.png" id="3_x2yvf"]
 [ext_resource type="Texture2D" uid="uid://dxadsoybckhp3" path="res://assets/UI/light_brown_brackets.png" id="4_uhagc"]
@@ -13,17 +14,20 @@ bg_color = Color(1, 0.98039216, 0.50980395, 1)
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wb0q5"]
 bg_color = Color(1, 0.98039216, 0.50980395, 1)
 
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_wb0q5"]
+shader = ExtResource("3_btxxm")
+shader_parameter/curvature = 0.01200000057
+shader_parameter/corner_radius = 0.06
+shader_parameter/border_color = Color(0, 0, 0, 1)
+shader_parameter/scanlines = 0.35
+shader_parameter/scanline_size = 4.1630001027425
+shader_parameter/vignette = 0.35
+shader_parameter/brightness = 1.2070000335825
+shader_parameter/rgb_mask = false
+shader_parameter/mask_strength = 0.3
+
 [node name="MainMenuScreen" type="Node2D" unique_id=1066546384]
 script = ExtResource("1_uhagc")
-
-[node name="HeroImage" type="TextureRect" parent="." unique_id=2055887941]
-z_index = 100
-offset_top = 11.0
-offset_right = 640.0
-offset_bottom = 316.0
-texture = ExtResource("1_yei5s")
-expand_mode = 1
-metadata/_edit_use_anchors_ = true
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=647267032]
 layer = -100
@@ -38,14 +42,24 @@ grow_vertical = 2
 color = Color(0.61960787, 0.9372549, 0.45490196, 1)
 metadata/_edit_use_anchors_ = true
 
-[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1927294019]
+[node name="HeroImage" type="TextureRect" parent="CanvasLayer" unique_id=2055887941]
+z_index = 100
+offset_top = -42.0
+offset_right = 640.0
+offset_bottom = 263.0
+texture = ExtResource("1_yei5s")
+expand_mode = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/HeroImage" unique_id=1927294019]
+layout_mode = 0
 offset_left = 231.0
-offset_top = 203.0
+offset_top = 245.0
 offset_right = 415.0
-offset_bottom = 327.0
+offset_bottom = 369.0
 theme_override_constants/separation = 10
 
-[node name="play_button" type="Button" parent="VBoxContainer" unique_id=1703062916]
+[node name="play_button" type="Button" parent="CanvasLayer/HeroImage/VBoxContainer" unique_id=1703062916]
 custom_minimum_size = Vector2(60, 25)
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5019608, 0.30980393, 0.30980393, 1)
@@ -57,7 +71,7 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_wb0q5")
 text = "Play"
 script = ExtResource("3_uhagc")
 
-[node name="Normal" type="NinePatchRect" parent="VBoxContainer/play_button" unique_id=908410987]
+[node name="Normal" type="NinePatchRect" parent="CanvasLayer/HeroImage/VBoxContainer/play_button" unique_id=908410987]
 unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = 15
@@ -75,7 +89,7 @@ patch_margin_top = 13
 patch_margin_right = 13
 patch_margin_bottom = 13
 
-[node name="Hover" type="NinePatchRect" parent="VBoxContainer/play_button" unique_id=992839519]
+[node name="Hover" type="NinePatchRect" parent="CanvasLayer/HeroImage/VBoxContainer/play_button" unique_id=992839519]
 unique_name_in_owner = true
 visible = false
 layout_mode = 1
@@ -94,7 +108,7 @@ patch_margin_top = 13
 patch_margin_right = 13
 patch_margin_bottom = 13
 
-[node name="how_button" type="Button" parent="VBoxContainer" unique_id=1769595450]
+[node name="how_button" type="Button" parent="CanvasLayer/HeroImage/VBoxContainer" unique_id=1769595450]
 custom_minimum_size = Vector2(60, 25)
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5019608, 0.30980393, 0.30980393, 1)
@@ -106,7 +120,7 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_wb0q5")
 text = "How to Play"
 script = ExtResource("3_uhagc")
 
-[node name="Normal" type="NinePatchRect" parent="VBoxContainer/how_button" unique_id=1689551716]
+[node name="Normal" type="NinePatchRect" parent="CanvasLayer/HeroImage/VBoxContainer/how_button" unique_id=1689551716]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -123,7 +137,7 @@ patch_margin_top = 13
 patch_margin_right = 13
 patch_margin_bottom = 13
 
-[node name="Hover" type="NinePatchRect" parent="VBoxContainer/how_button" unique_id=1577914585]
+[node name="Hover" type="NinePatchRect" parent="CanvasLayer/HeroImage/VBoxContainer/how_button" unique_id=1577914585]
 visible = false
 layout_mode = 1
 anchors_preset = 15
@@ -141,7 +155,7 @@ patch_margin_top = 13
 patch_margin_right = 13
 patch_margin_bottom = 13
 
-[node name="exit_button" type="Button" parent="VBoxContainer" unique_id=671389892]
+[node name="exit_button" type="Button" parent="CanvasLayer/HeroImage/VBoxContainer" unique_id=671389892]
 custom_minimum_size = Vector2(60, 25)
 layout_mode = 2
 theme_override_colors/font_color = Color(0.5019608, 0.30980393, 0.30980393, 1)
@@ -153,7 +167,7 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_wb0q5")
 text = "Exit"
 script = ExtResource("3_uhagc")
 
-[node name="Normal" type="NinePatchRect" parent="VBoxContainer/exit_button" unique_id=1455615340]
+[node name="Normal" type="NinePatchRect" parent="CanvasLayer/HeroImage/VBoxContainer/exit_button" unique_id=1455615340]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -170,7 +184,7 @@ patch_margin_top = 13
 patch_margin_right = 13
 patch_margin_bottom = 13
 
-[node name="Hover" type="NinePatchRect" parent="VBoxContainer/exit_button" unique_id=1330619847]
+[node name="Hover" type="NinePatchRect" parent="CanvasLayer/HeroImage/VBoxContainer/exit_button" unique_id=1330619847]
 visible = false
 layout_mode = 1
 anchors_preset = 15
@@ -188,8 +202,22 @@ patch_margin_top = 13
 patch_margin_right = 13
 patch_margin_bottom = 13
 
-[connection signal="pressed" from="VBoxContainer/play_button" to="." method="_on_play_button_pressed"]
-[connection signal="pressed" from="VBoxContainer/play_button" to="VBoxContainer/play_button" method="_on_pressed"]
-[connection signal="pressed" from="VBoxContainer/how_button" to="." method="_on_how_button_pressed"]
-[connection signal="pressed" from="VBoxContainer/how_button" to="VBoxContainer/how_button" method="_on_pressed"]
-[connection signal="pressed" from="VBoxContainer/exit_button" to="." method="_on_exit_button_pressed"]
+[node name="ColorRect2" type="ColorRect" parent="CanvasLayer/HeroImage" unique_id=1877721281]
+material = SubResource("ShaderMaterial_wb0q5")
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.078688525
+anchor_right = 1.0
+anchor_bottom = 1.0786885
+offset_top = -11.0
+offset_bottom = 87.5
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+metadata/_edit_use_anchors_ = true
+
+[connection signal="pressed" from="CanvasLayer/HeroImage/VBoxContainer/play_button" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/HeroImage/VBoxContainer/play_button" to="CanvasLayer/HeroImage/VBoxContainer/play_button" method="_on_pressed"]
+[connection signal="pressed" from="CanvasLayer/HeroImage/VBoxContainer/how_button" to="." method="_on_how_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/HeroImage/VBoxContainer/how_button" to="CanvasLayer/HeroImage/VBoxContainer/how_button" method="_on_pressed"]
+[connection signal="pressed" from="CanvasLayer/HeroImage/VBoxContainer/exit_button" to="." method="_on_exit_button_pressed"]
