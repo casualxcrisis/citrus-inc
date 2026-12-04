@@ -134,6 +134,7 @@ func _car_shaker():
 
 func _on_hit_area_area_entered(area: Area2D) -> void:
 	if area.is_in_group("pothole"):
+		Global.fruit_score -= Global.obst_score_loss
 		%PotholeHit.play()
 		_shaker_pot()
 	

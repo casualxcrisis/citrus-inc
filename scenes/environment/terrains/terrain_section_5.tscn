@@ -43,14 +43,6 @@ collision_mask = 32768
 position = Vector2(108, 634.5)
 shape = SubResource("RectangleShape2D_eaa38")
 
-[node name="MovingObstacles" type="Node2D" parent="." unique_id=802301206]
-
-[node name="BusinessDude" parent="MovingObstacles" unique_id=287323599 instance=ExtResource("4_q0ps7")]
-position = Vector2(3, 755)
-
-[node name="RedCar" parent="MovingObstacles" unique_id=712886109 instance=ExtResource("4_jrq8c")]
-position = Vector2(368, 183)
-
 [node name="StaticObstacles" type="Node2D" parent="." unique_id=1432856084]
 
 [node name="hotdog_cart" parent="StaticObstacles" unique_id=569065226 instance=ExtResource("7_wpjcm")]
@@ -94,6 +86,14 @@ position = Vector2(482, 262)
 
 [node name="mail_box3" parent="StaticObstacles" unique_id=2134425620 instance=ExtResource("8_1etb8")]
 position = Vector2(481, 167)
+
+[node name="MovingObstacles" type="Node2D" parent="." unique_id=802301206]
+
+[node name="BusinessDude" parent="MovingObstacles" unique_id=287323599 instance=ExtResource("4_q0ps7")]
+position = Vector2(3, 755)
+
+[node name="RedCar" parent="MovingObstacles" unique_id=712886109 instance=ExtResource("4_jrq8c")]
+position = Vector2(368, 183)
 
 [node name="Pickups" type="Node2D" parent="." unique_id=948624545]
 

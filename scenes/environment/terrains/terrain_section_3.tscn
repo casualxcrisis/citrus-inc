@@ -127,53 +127,53 @@ position = Vector2(483, 451)
 
 [node name="Pickups" type="Node2D" parent="." unique_id=2103141084]
 
-[node name="Orange" parent="." unique_id=559488699 instance=ExtResource("10_r1enx")]
+[node name="Orange" parent="Pickups" unique_id=559488699 instance=ExtResource("10_r1enx")]
 position = Vector2(366, 444)
 
-[node name="Lime" parent="." unique_id=1046087337 instance=ExtResource("11_son47")]
+[node name="Lime" parent="Pickups" unique_id=1046087337 instance=ExtResource("11_son47")]
 position = Vector2(233, 1176)
 
-[node name="Lime2" parent="." unique_id=1662058764 instance=ExtResource("11_son47")]
+[node name="Lime2" parent="Pickups" unique_id=1662058764 instance=ExtResource("11_son47")]
 position = Vector2(303, 1120)
 
-[node name="Lime3" parent="." unique_id=833346738 instance=ExtResource("11_son47")]
+[node name="Lime3" parent="Pickups" unique_id=833346738 instance=ExtResource("11_son47")]
 position = Vector2(370, 1058)
 
-[node name="Lemon" parent="." unique_id=1198433049 instance=ExtResource("8_rqm2v")]
+[node name="Lemon" parent="Pickups" unique_id=1198433049 instance=ExtResource("8_rqm2v")]
 position = Vector2(436, 972)
 
-[node name="Lemon2" parent="." unique_id=1844761295 instance=ExtResource("8_rqm2v")]
+[node name="Lemon2" parent="Pickups" unique_id=1844761295 instance=ExtResource("8_rqm2v")]
 position = Vector2(438, 908)
 
-[node name="Lime5" parent="." unique_id=113766063 instance=ExtResource("11_son47")]
+[node name="Lime5" parent="Pickups" unique_id=113766063 instance=ExtResource("11_son47")]
 position = Vector2(297, 801)
 
-[node name="Lime4" parent="." unique_id=2108119384 instance=ExtResource("11_son47")]
+[node name="Lime4" parent="Pickups" unique_id=2108119384 instance=ExtResource("11_son47")]
 position = Vector2(354, 868)
 
-[node name="Lime6" parent="." unique_id=513049144 instance=ExtResource("11_son47")]
+[node name="Lime6" parent="Pickups" unique_id=513049144 instance=ExtResource("11_son47")]
 position = Vector2(255, 747)
 
-[node name="Lime10" parent="." unique_id=982327036 instance=ExtResource("11_son47")]
+[node name="Lime10" parent="Pickups" unique_id=982327036 instance=ExtResource("11_son47")]
 position = Vector2(325, 271)
 
-[node name="Lime11" parent="." unique_id=479682002 instance=ExtResource("11_son47")]
+[node name="Lime11" parent="Pickups" unique_id=479682002 instance=ExtResource("11_son47")]
 position = Vector2(382, 338)
 
-[node name="Lime12" parent="." unique_id=1804676235 instance=ExtResource("11_son47")]
+[node name="Lime12" parent="Pickups" unique_id=1804676235 instance=ExtResource("11_son47")]
 position = Vector2(283, 217)
 
-[node name="Orange2" parent="." unique_id=164674672 instance=ExtResource("10_r1enx")]
+[node name="Orange2" parent="Pickups" unique_id=164674672 instance=ExtResource("10_r1enx")]
 position = Vector2(181, 685)
 
-[node name="Orange3" parent="." unique_id=2133427557 instance=ExtResource("10_r1enx")]
+[node name="Orange3" parent="Pickups" unique_id=2133427557 instance=ExtResource("10_r1enx")]
 position = Vector2(180, 637)
 
-[node name="Lime7" parent="." unique_id=781823517 instance=ExtResource("11_son47")]
+[node name="Lime7" parent="Pickups" unique_id=781823517 instance=ExtResource("11_son47")]
 position = Vector2(240, 596)
 
-[node name="Lime8" parent="." unique_id=896823628 instance=ExtResource("11_son47")]
+[node name="Lime8" parent="Pickups" unique_id=896823628 instance=ExtResource("11_son47")]
 position = Vector2(291, 551)
 
-[node name="Lime9" parent="." unique_id=926856125 instance=ExtResource("11_son47")]
+[node name="Lime9" parent="Pickups" unique_id=926856125 instance=ExtResource("11_son47")]
 position = Vector2(341, 508)

@@ -2,6 +2,12 @@
 
 [ext_resource type="Script" uid="uid://lywjys4k3bhw" path="res://assets/scripts/levels/terrain_section.gd" id="1_rv0tp"]
 [ext_resource type="Texture2D" uid="uid://dqv0yjldyd053" path="res://assets/art/tiles/tileset_1c.png" id="2_2mw6w"]
+[ext_resource type="PackedScene" uid="uid://b11cxsjkoe77o" path="res://scenes/obstacles/red_car.tscn" id="3_txg51"]
+[ext_resource type="PackedScene" uid="uid://dt1ln4s2oqode" path="res://scenes/obstacles/yellow_car.tscn" id="4_hidx6"]
+[ext_resource type="PackedScene" uid="uid://dtgkfxti5hbcj" path="res://scenes/obstacles/blue_car.tscn" id="9_q75m4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2mw6w"]
+size = Vector2(23, 1289)
 
 [node name="TerrainSection1" type="Node2D" unique_id=443707818]
 script = ExtResource("1_rv0tp")
@@ -10,3 +16,30 @@ script = ExtResource("1_rv0tp")
 z_index = -100
 position = Vector2(320, 640)
 texture = ExtResource("2_2mw6w")
+
+[node name="Border" type="StaticBody2D" parent="." unique_id=1040146609]
+position = Vector2(12, 0)
+collision_layer = 32768
+collision_mask = 32768
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Border" unique_id=1433085344]
+position = Vector2(108, 634.5)
+shape = SubResource("RectangleShape2D_2mw6w")
+
+[node name="Border2" type="StaticBody2D" parent="." unique_id=1603819643]
+position = Vector2(413, -1)
+collision_layer = 32768
+collision_mask = 32768
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Border2" unique_id=1188723650]
+position = Vector2(108, 634.5)
+shape = SubResource("RectangleShape2D_2mw6w")
+
+[node name="RedCar" parent="." unique_id=712886109 instance=ExtResource("3_txg51")]
+position = Vector2(241, 157)
+
+[node name="YellowCar" parent="." unique_id=858173922 instance=ExtResource("4_hidx6")]
+position = Vector2(241, 417)
+
+[node name="BlueCar" parent="." unique_id=2124743698 instance=ExtResource("9_q75m4")]
+position = Vector2(386, 674)

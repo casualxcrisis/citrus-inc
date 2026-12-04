@@ -2,6 +2,13 @@
 
 [ext_resource type="Script" uid="uid://lywjys4k3bhw" path="res://assets/scripts/levels/terrain_section.gd" id="1_2mwfg"]
 [ext_resource type="Texture2D" uid="uid://dj7dtb06c3ofw" path="res://assets/art/tiles/tileset_2.png" id="2_wtk8o"]
+[ext_resource type="PackedScene" uid="uid://c7dl1p86y5c2q" path="res://scenes/obstacles/caution_sign.tscn" id="3_n7isj"]
+[ext_resource type="PackedScene" uid="uid://c00mol5iwjisl" path="res://scenes/obstacles/trash_can.tscn" id="4_3r8a8"]
+[ext_resource type="PackedScene" uid="uid://fp5s56vt6moc" path="res://scenes/obstacles/pothole.tscn" id="6_sc63o"]
+[ext_resource type="PackedScene" uid="uid://dhj8tnd0e81a3" path="res://scenes/obstacles/hotdog_cart.tscn" id="7_2r5mg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_17sva"]
+size = Vector2(23, 1289)
 
 [node name="TerrainSection1" type="Node2D" unique_id=443707818]
 script = ExtResource("1_2mwfg")
@@ -10,3 +17,61 @@ script = ExtResource("1_2mwfg")
 z_index = -100
 position = Vector2(320, 640)
 texture = ExtResource("2_wtk8o")
+
+[node name="Border" type="StaticBody2D" parent="." unique_id=385081258]
+position = Vector2(12, 0)
+collision_layer = 32768
+collision_mask = 32768
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Border" unique_id=896089980]
+position = Vector2(108, 634.5)
+shape = SubResource("RectangleShape2D_17sva")
+
+[node name="Border2" type="StaticBody2D" parent="." unique_id=1556573693]
+position = Vector2(413, -1)
+collision_layer = 32768
+collision_mask = 32768
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Border2" unique_id=1931685910]
+position = Vector2(108, 634.5)
+shape = SubResource("RectangleShape2D_17sva")
+
+[node name="StaticObstacles" type="Node2D" parent="." unique_id=1302743780]
+
+[node name="CautionSign" parent="StaticObstacles" unique_id=646267089 instance=ExtResource("3_n7isj")]
+position = Vector2(323, 1034)
+
+[node name="trash_can" parent="StaticObstacles" unique_id=731089628 instance=ExtResource("4_3r8a8")]
+position = Vector2(223, 1030)
+
+[node name="trash_can2" parent="StaticObstacles" unique_id=213699106 instance=ExtResource("4_3r8a8")]
+position = Vector2(428, 1030)
+
+[node name="hotdog_cart" parent="StaticObstacles" unique_id=569065226 instance=ExtResource("7_2r5mg")]
+position = Vector2(309, 701)
+
+[node name="trash_can3" parent="StaticObstacles" unique_id=246333985 instance=ExtResource("4_3r8a8")]
+position = Vector2(224, 555)
+
+[node name="trash_can4" parent="StaticObstacles" unique_id=107081265 instance=ExtResource("4_3r8a8")]
+position = Vector2(171, 555)
+
+[node name="trash_can5" parent="StaticObstacles" unique_id=890367068 instance=ExtResource("4_3r8a8")]
+position = Vector2(416, 554)
+
+[node name="trash_can6" parent="StaticObstacles" unique_id=1746235061 instance=ExtResource("4_3r8a8")]
+position = Vector2(475, 554)
+
+[node name="trash_can7" parent="StaticObstacles" unique_id=1336190285 instance=ExtResource("4_3r8a8")]
+position = Vector2(360, 389)
+
+[node name="trash_can8" parent="StaticObstacles" unique_id=1762145610 instance=ExtResource("4_3r8a8")]
+position = Vector2(293, 390)
+
+[node name="Pothole" parent="StaticObstacles" unique_id=1991561950 instance=ExtResource("6_sc63o")]
+position = Vector2(210, 691)
+scale = Vector2(1.905, 1.905)
+
+[node name="Pothole2" parent="StaticObstacles" unique_id=1428127227 instance=ExtResource("6_sc63o")]
+position = Vector2(437, 691)
+scale = Vector2(1.905, 1.905)

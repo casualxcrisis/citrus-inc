@@ -24,8 +24,8 @@ var orange = 30
 var buddha = 50
 var buddha_bool = false
 var cell_bool = false
-var obst_score_loss = 10 
-var ped_score_loss = 30 
+var obst_score_loss = 100
+var ped_score_loss = 220
 var mult_bool = false
 
 #Level Timer
