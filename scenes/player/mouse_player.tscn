@@ -5,6 +5,7 @@
 [ext_resource type="AudioStream" uid="uid://j8abj1ulv5pp" path="res://assets/soundfx/fruitpickup.wav" id="3_cisf6"]
 [ext_resource type="AudioStream" uid="uid://l0uknt8r562m" path="res://assets/soundfx/carcrash.wav" id="3_s1xe2"]
 [ext_resource type="AudioStream" uid="uid://cug5facqhyp82" path="res://assets/soundfx/buddha_pickup.wav" id="4_mblnd"]
+[ext_resource type="AudioStream" uid="uid://b5cy2c7x6r243" path="res://assets/soundfx/budda_aura.wav" id="5_4ur07"]
 [ext_resource type="AudioStream" uid="uid://di56rwfyp2y3f" path="res://assets/soundfx/pedhit.wav" id="6_4ur07"]
 [ext_resource type="AudioStream" uid="uid://lcba0yim2e4i" path="res://assets/soundfx/obsthit.wav" id="6_mblnd"]
 
@@ -288,8 +289,9 @@ pitch_scale = 1.38
 unique_name_in_owner = true
 stream = ExtResource("4_mblnd")
 
-[node name="InvincibilityAura" type="AudioStreamPlayer2D" parent="." unique_id=565876370]
+[node name="BuddhaAura" type="AudioStreamPlayer2D" parent="." unique_id=565876370]
 unique_name_in_owner = true
+stream = ExtResource("5_4ur07")
 
 [node name="CarCrash" type="AudioStreamPlayer2D" parent="." unique_id=781222131]
 unique_name_in_owner = true

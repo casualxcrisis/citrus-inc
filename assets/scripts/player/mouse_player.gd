@@ -87,6 +87,7 @@ func _buddha_buffer():
 	%BuddhaAnim.play("buddha_flash")
 	%BuddhaParticles.emitting = true
 	await get_tree().create_timer(10).timeout
+	%BuddhaAura.stop()
 	%BuddhaAnim.stop()
 	%BuddhaParticles.emitting = false
 	%HitArea.set_collision_layer_value(3, true)
@@ -168,7 +169,7 @@ func _on_pick_up_area_body_entered(body: Node2D) -> void:
 			Global.fruit_score += Global.orange
 		body.queue_free()
 	elif body.is_in_group("buddha"):
-		%BuddhaPickup.play()
+		%BuddhaAura.play()
 		Global.fruit_score += Global.buddha
 		Global.buddha_bool = true
 		body.queue_free()
