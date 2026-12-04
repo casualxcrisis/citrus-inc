@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://b34b4uca5qh7b"
+path="res://.godot/imported/It's Bossin Time.ogg-35b7398b720dfa41e62944b0a3e21e53.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/music/It's Bossin Time.ogg"
+dest_files=["res://.godot/imported/It's Bossin Time.ogg-35b7398b720dfa41e62944b0a3e21e53.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

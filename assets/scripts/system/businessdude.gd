@@ -7,7 +7,7 @@ func _process(delta: float) -> void:
 	if Global.ped_bool:
 		velocity.x = 160
 		move_and_slide()
-		await get_tree().create_timer(3).timeout
+		await get_tree().create_timer(5).timeout
 		Global.ped_bool = false
 		
 		

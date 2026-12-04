@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://8wl1xnnmnuv3"
+path="res://.godot/imported/Merch City.ogg-65c216bcbfac90bdef091c46e6ed398d.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/music/Merch City.ogg"
+dest_files=["res://.godot/imported/Merch City.ogg-65c216bcbfac90bdef091c46e6ed398d.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

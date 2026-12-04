@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://c25nv1c1clthu" path="res://scenes/environment/terrains/terrain_controller.tscn" id="5_380s4"]
 [ext_resource type="FontFile" uid="uid://dqm0auf56xh1w" path="res://assets/UI/GravityBold8.ttf" id="6_jpf7c"]
 [ext_resource type="Script" uid="uid://6lk1tsyfipd8" path="res://assets/scripts/system/score_label.gd" id="7_0qc58"]
+[ext_resource type="AudioStream" uid="uid://confq0r6bkff0" path="res://assets/music/Battle Mage.ogg" id="8_0qc58"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_0yd1l"]
 shader = ExtResource("2_0qc58")
@@ -80,3 +81,7 @@ theme_override_fonts/normal_font = ExtResource("6_jpf7c")
 bbcode_enabled = true
 horizontal_alignment = 1
 script = ExtResource("7_0qc58")
+
+[node name="Music" type="AudioStreamPlayer2D" parent="." unique_id=1559980319]
+stream = ExtResource("8_0qc58")
+autoplay = true

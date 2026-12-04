@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://dksdxaqo7wby7" path="res://assets/scripts/system/game_over.gd" id="1_vfrx6"]
 [ext_resource type="Shader" uid="uid://dxtmsrujrl8vv" path="res://assets/shaders/crt.gdshader" id="2_fu4wh"]
 [ext_resource type="FontFile" uid="uid://dqm0auf56xh1w" path="res://assets/UI/GravityBold8.ttf" id="4_o6b8n"]
+[ext_resource type="AudioStream" uid="uid://1wjd4ko5hi2d" path="res://assets/music/Spider's Grotto.ogg" id="5_o6b8n"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_fu4wh"]
 shader = ExtResource("2_fu4wh")
@@ -70,3 +71,7 @@ theme_override_fonts/normal_font = ExtResource("4_o6b8n")
 bbcode_enabled = true
 horizontal_alignment = 1
 visible_characters = 0
+
+[node name="Music" type="AudioStreamPlayer2D" parent="." unique_id=609679344]
+stream = ExtResource("5_o6b8n")
+autoplay = true

@@ -7,6 +7,7 @@
 [ext_resource type="Script" uid="uid://q78iibt04ayn" path="res://scenes/ui/play_button.gd" id="3_uhagc"]
 [ext_resource type="Texture2D" uid="uid://c7prdtf3qqem3" path="res://assets/UI/brown_brackets.png" id="3_x2yvf"]
 [ext_resource type="Texture2D" uid="uid://dxadsoybckhp3" path="res://assets/UI/light_brown_brackets.png" id="4_uhagc"]
+[ext_resource type="AudioStream" uid="uid://b34b4uca5qh7b" path="res://assets/music/It's Bossin Time.ogg" id="8_wb0q5"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_f1xjs"]
 bg_color = Color(1, 0.98039216, 0.50980395, 1)
@@ -215,6 +216,10 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 metadata/_edit_use_anchors_ = true
+
+[node name="Music" type="AudioStreamPlayer2D" parent="." unique_id=1827170345]
+stream = ExtResource("8_wb0q5")
+autoplay = true
 
 [connection signal="pressed" from="CanvasLayer/HeroImage/VBoxContainer/play_button" to="." method="_on_play_button_pressed"]
 [connection signal="pressed" from="CanvasLayer/HeroImage/VBoxContainer/play_button" to="CanvasLayer/HeroImage/VBoxContainer/play_button" method="_on_pressed"]

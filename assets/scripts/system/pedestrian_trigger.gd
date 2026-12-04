@@ -8,5 +8,5 @@ func _on_body_entered(body: Node2D) -> void:
 ##Sets pedestrian walk and stops them to keep pedestrians from already walking in different level chunks
 func _ped_walk():
 	Global.ped_bool = true
-	await get_tree().create_timer(5).timeout
+	await get_tree().create_timer(7).timeout
 	Global.ped_bool = false
