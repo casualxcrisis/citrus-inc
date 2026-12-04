@@ -43,7 +43,7 @@ position = Vector2(325, -326)
 [node name="MousePlayer" parent="." unique_id=2094407848 instance=ExtResource("2_vpoes")]
 unique_name_in_owner = true
 position = Vector2(320, 217)
-scale = Vector2(1.275, 1.275)
+scale = Vector2(1.165, 1.165)
 
 [node name="PlayerCam" type="Camera2D" parent="." unique_id=1266301556]
 unique_name_in_owner = true

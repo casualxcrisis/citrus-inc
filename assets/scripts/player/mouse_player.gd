@@ -84,7 +84,11 @@ func _on_animated_sprite_2d_animation_finished():
 func _buddha_buffer():
 	%HitArea.set_collision_layer_value(3, false)
 	%HitArea.set_collision_mask_value(3, false)
+	%BuddhaAnim.play("buddha_flash")
+	%BuddhaParticles.emitting = true
 	await get_tree().create_timer(10).timeout
+	%BuddhaAnim.stop()
+	%BuddhaParticles.emitting = false
 	%HitArea.set_collision_layer_value(3, true)
 	%HitArea.set_collision_mask_value(3, true)
 	Global.buddha_bool = false 

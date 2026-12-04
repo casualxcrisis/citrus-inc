@@ -164,6 +164,44 @@ format = 3
 _data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.41134748, 0.7873564), 0.0, 0.0, 0, 0, Vector2(1, 0.16091955), 0.0, 0.0, 0, 0]
 point_count = 3
 
+[sub_resource type="Animation" id="Animation_mblnd"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimatedSprite2D:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_4ur07"]
+resource_name = "buddha_flash"
+length = 0.8333333
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimatedSprite2D:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.23333333, 0.46666667, 0.7),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0.20392157), Color(1, 1, 1, 1), Color(1, 1, 1, 0.20392157)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_xevv7"]
+_data = {
+&"RESET": SubResource("Animation_mblnd"),
+&"buddha_flash": SubResource("Animation_4ur07")
+}
+
 [node name="MousePlayer" type="CharacterBody2D" unique_id=2094407848 groups=["player"]]
 script = ExtResource("1_f33fw")
 
@@ -270,6 +308,23 @@ stream = ExtResource("6_mblnd")
 [node name="PedHit" type="AudioStreamPlayer2D" parent="." unique_id=1273859044]
 unique_name_in_owner = true
 stream = ExtResource("6_4ur07")
+
+[node name="BuddhaAnim" type="AnimationPlayer" parent="." unique_id=1001719160]
+unique_name_in_owner = true
+libraries/ = SubResource("AnimationLibrary_xevv7")
+
+[node name="BuddhaParticles" type="CPUParticles2D" parent="." unique_id=2071511022]
+unique_name_in_owner = true
+position = Vector2(0, 6)
+emitting = false
+amount = 71
+emission_shape = 3
+emission_rect_extents = Vector2(17.405, 26.24)
+spread = 180.0
+gravity = Vector2(0, 0)
+scale_amount_min = 0.6
+scale_amount_max = 2.75
+color = Color(1, 1, 0.13725491, 1)
 
 [connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_animation_finished"]
 [connection signal="area_entered" from="HitArea" to="." method="_on_hit_area_area_entered"]
