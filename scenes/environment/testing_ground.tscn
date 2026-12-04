@@ -34,6 +34,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
+metadata/_edit_use_anchors_ = true
 
 [node name="Pothole" parent="." unique_id=1991561950 instance=ExtResource("5_teywi")]
 position = Vector2(325, -326)

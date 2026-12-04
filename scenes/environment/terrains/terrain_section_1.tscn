@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://iqpocu10yp6f" path="res://scenes/obstacles/businessdude.tscn" id="6_v5uc0"]
 [ext_resource type="PackedScene" uid="uid://fp5s56vt6moc" path="res://scenes/obstacles/pothole.tscn" id="7_bfuwf"]
 [ext_resource type="PackedScene" uid="uid://dhj8tnd0e81a3" path="res://scenes/obstacles/hotdog_cart.tscn" id="8_byhto"]
+[ext_resource type="PackedScene" uid="uid://bfu5o8nu4g5q4" path="res://scenes/pickups/lemon.tscn" id="9_byhto"]
 
 [node name="TerrainSection1" type="Node2D" unique_id=443707818]
 script = ExtResource("1_2juy7")
@@ -34,3 +35,6 @@ position = Vector2(228, 347)
 
 [node name="hotdog_cart" parent="." unique_id=569065226 instance=ExtResource("8_byhto")]
 position = Vector2(212, 493)
+
+[node name="Lemon" parent="." unique_id=1198433049 instance=ExtResource("9_byhto")]
+position = Vector2(420, 432)

@@ -25,6 +25,7 @@ func  _physics_process(delta: float) -> void:
 		Global.base_speed = 0
 		await get_tree().create_timer(1.3).timeout
 		%Explosion.visible = false
+		Global.end_score = Global.fruit_score
 		get_tree().change_scene_to_file.call_deferred("res://scenes/ui/game_over.tscn")
 	if Global.buddha_bool:
 		_buddha_buffer()
