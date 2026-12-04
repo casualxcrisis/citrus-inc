@@ -2,6 +2,18 @@
 
 [ext_resource type="Script" uid="uid://lywjys4k3bhw" path="res://assets/scripts/levels/terrain_section.gd" id="1_8tbcy"]
 [ext_resource type="Texture2D" uid="uid://btiklo76xwpmx" path="res://assets/art/tiles/tileset_1d.png" id="2_06qc8"]
+[ext_resource type="PackedScene" uid="uid://b11cxsjkoe77o" path="res://scenes/obstacles/red_car.tscn" id="3_ke7u7"]
+[ext_resource type="PackedScene" uid="uid://iqpocu10yp6f" path="res://scenes/obstacles/businessdude.tscn" id="4_1ygoj"]
+[ext_resource type="PackedScene" uid="uid://uoqefj0fopnx" path="res://scenes/obstacles/curvy_sign.tscn" id="6_1ygoj"]
+[ext_resource type="PackedScene" uid="uid://fp5s56vt6moc" path="res://scenes/obstacles/pothole.tscn" id="6_vputc"]
+[ext_resource type="PackedScene" uid="uid://dhj8tnd0e81a3" path="res://scenes/obstacles/hotdog_cart.tscn" id="7_le2om"]
+[ext_resource type="PackedScene" uid="uid://ban8y6arulvl1" path="res://scenes/obstacles/left_street_lamp.tscn" id="7_uv6fl"]
+[ext_resource type="PackedScene" uid="uid://ditp3rcy41g6p" path="res://scenes/obstacles/right_street_lamp.tscn" id="8_vputc"]
+[ext_resource type="PackedScene" uid="uid://b5eer6m3dl4hs" path="res://scenes/obstacles/pedestrian_sign.tscn" id="9_le2om"]
+[ext_resource type="PackedScene" uid="uid://cau6pxk24i2b8" path="res://scenes/obstacles/mail_box.tscn" id="11_fb4rr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cp3bn"]
+size = Vector2(23, 1289)
 
 [node name="TerrainSection1" type="Node2D" unique_id=443707818]
 script = ExtResource("1_8tbcy")
@@ -10,3 +22,67 @@ script = ExtResource("1_8tbcy")
 z_index = -100
 position = Vector2(320, 640)
 texture = ExtResource("2_06qc8")
+
+[node name="Border" type="StaticBody2D" parent="." unique_id=575765723]
+position = Vector2(12, 0)
+collision_layer = 32768
+collision_mask = 32768
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Border" unique_id=1833352570]
+position = Vector2(108, 634.5)
+shape = SubResource("RectangleShape2D_cp3bn")
+
+[node name="Border2" type="StaticBody2D" parent="." unique_id=1868615040]
+position = Vector2(413, -1)
+collision_layer = 32768
+collision_mask = 32768
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Border2" unique_id=982445881]
+position = Vector2(108, 634.5)
+shape = SubResource("RectangleShape2D_cp3bn")
+
+[node name="MovingObstacles" type="Node2D" parent="." unique_id=646848045]
+
+[node name="RedCar" parent="MovingObstacles" unique_id=712886109 instance=ExtResource("3_ke7u7")]
+position = Vector2(245, 99)
+
+[node name="BusinessDude" parent="MovingObstacles" unique_id=287323599 instance=ExtResource("4_1ygoj")]
+position = Vector2(2, 177)
+
+[node name="hotdog_cart" parent="MovingObstacles" unique_id=569065226 instance=ExtResource("7_le2om")]
+position = Vector2(424, 613)
+
+[node name="CurvySign" parent="MovingObstacles" unique_id=646267089 instance=ExtResource("6_1ygoj")]
+position = Vector2(480, 32)
+
+[node name="RedCar2" parent="MovingObstacles" unique_id=748767888 instance=ExtResource("3_ke7u7")]
+position = Vector2(369, 497)
+
+[node name="hotdog_cart" parent="." unique_id=126493428 instance=ExtResource("7_le2om")]
+position = Vector2(148, 764)
+
+[node name="StaticObstacles" type="Node2D" parent="." unique_id=248728757]
+
+[node name="LeftStreetLamp" parent="StaticObstacles" unique_id=637719745 instance=ExtResource("7_uv6fl")]
+position = Vector2(156, 1168)
+
+[node name="street_lamp3" parent="StaticObstacles" unique_id=1460166768 instance=ExtResource("8_vputc")]
+position = Vector2(482, 1167)
+
+[node name="LeftStreetLamp2" parent="StaticObstacles" unique_id=616265455 instance=ExtResource("7_uv6fl")]
+position = Vector2(156, 451)
+
+[node name="street_lamp4" parent="StaticObstacles" unique_id=1936603623 instance=ExtResource("8_vputc")]
+position = Vector2(482, 450)
+
+[node name="PedestrianSign" parent="StaticObstacles" unique_id=1468866644 instance=ExtResource("9_le2om")]
+position = Vector2(481, 550)
+
+[node name="Pothole" parent="StaticObstacles" unique_id=1991561950 instance=ExtResource("6_vputc")]
+position = Vector2(246.99998, 624)
+scale = Vector2(1.915, 1.915)
+
+[node name="mail_box" parent="StaticObstacles" unique_id=1206943739 instance=ExtResource("11_fb4rr")]
+position = Vector2(482, 831)
+
+[node name="Pickups" type="Node2D" parent="." unique_id=466771917]

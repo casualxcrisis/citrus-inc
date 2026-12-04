@@ -2,6 +2,21 @@
 
 [ext_resource type="Script" uid="uid://lywjys4k3bhw" path="res://assets/scripts/levels/terrain_section.gd" id="1_5325w"]
 [ext_resource type="Texture2D" uid="uid://dqv0yjldyd053" path="res://assets/art/tiles/tileset_1c.png" id="2_wqpdy"]
+[ext_resource type="PackedScene" uid="uid://cxhioekjgf8e0" path="res://scenes/pickups/buddha_hand.tscn" id="3_t6icv"]
+[ext_resource type="PackedScene" uid="uid://dt1ln4s2oqode" path="res://scenes/obstacles/yellow_car.tscn" id="3_yuk0e"]
+[ext_resource type="PackedScene" uid="uid://c00mol5iwjisl" path="res://scenes/obstacles/trash_can.tscn" id="5_mjdae"]
+[ext_resource type="PackedScene" uid="uid://c7dl1p86y5c2q" path="res://scenes/obstacles/caution_sign.tscn" id="7_84btc"]
+[ext_resource type="PackedScene" uid="uid://dhj8tnd0e81a3" path="res://scenes/obstacles/hotdog_cart.tscn" id="7_mjdae"]
+[ext_resource type="PackedScene" uid="uid://bfu5o8nu4g5q4" path="res://scenes/pickups/lemon.tscn" id="8_84btc"]
+[ext_resource type="PackedScene" uid="uid://cau6pxk24i2b8" path="res://scenes/obstacles/mail_box.tscn" id="8_ike5v"]
+[ext_resource type="PackedScene" uid="uid://dtgkfxti5hbcj" path="res://scenes/obstacles/blue_car.tscn" id="9_ike5v"]
+[ext_resource type="PackedScene" uid="uid://ban8y6arulvl1" path="res://scenes/obstacles/left_street_lamp.tscn" id="9_soq0l"]
+[ext_resource type="PackedScene" uid="uid://ditp3rcy41g6p" path="res://scenes/obstacles/right_street_lamp.tscn" id="10_ojjnn"]
+[ext_resource type="PackedScene" uid="uid://q7b2da0rlp51" path="res://scenes/pickups/lime.tscn" id="13_jmty8"]
+[ext_resource type="PackedScene" uid="uid://dk535grgualkj" path="res://scenes/pickups/orange.tscn" id="14_1oeg1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5xm4l"]
+size = Vector2(23, 1289)
 
 [node name="TerrainSection1" type="Node2D" unique_id=443707818]
 script = ExtResource("1_5325w")
@@ -10,3 +25,102 @@ script = ExtResource("1_5325w")
 z_index = -100
 position = Vector2(320, 640)
 texture = ExtResource("2_wqpdy")
+
+[node name="Border" type="StaticBody2D" parent="." unique_id=539358363]
+position = Vector2(18, -1)
+collision_layer = 32768
+collision_mask = 32768
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Border" unique_id=920925895]
+position = Vector2(108, 634.5)
+shape = SubResource("RectangleShape2D_5xm4l")
+
+[node name="Border2" type="StaticBody2D" parent="." unique_id=788525074]
+position = Vector2(408, 6)
+collision_layer = 32768
+collision_mask = 32768
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Border2" unique_id=401020924]
+position = Vector2(108, 634.5)
+shape = SubResource("RectangleShape2D_5xm4l")
+
+[node name="MovingObstacles" type="Node2D" parent="." unique_id=1548073504]
+
+[node name="YellowCar" parent="MovingObstacles" unique_id=712886109 instance=ExtResource("3_yuk0e")]
+position = Vector2(238, 559)
+
+[node name="BlueCar" parent="MovingObstacles" unique_id=2022147056 instance=ExtResource("9_ike5v")]
+position = Vector2(235, 162)
+
+[node name="StaticObstacles" type="Node2D" parent="." unique_id=1208496750]
+
+[node name="trash_can3" parent="StaticObstacles" unique_id=731089628 instance=ExtResource("5_mjdae")]
+position = Vector2(419, 1038)
+
+[node name="trash_can4" parent="StaticObstacles" unique_id=965757180 instance=ExtResource("5_mjdae")]
+position = Vector2(452, 1018)
+
+[node name="trash_can" parent="StaticObstacles" unique_id=1633640092 instance=ExtResource("5_mjdae")]
+position = Vector2(352, 1074)
+
+[node name="trash_can2" parent="StaticObstacles" unique_id=2102239928 instance=ExtResource("5_mjdae")]
+position = Vector2(385, 1054)
+
+[node name="hotdog_cart" parent="StaticObstacles" unique_id=569065226 instance=ExtResource("7_mjdae")]
+position = Vector2(407, 454)
+
+[node name="CautionSign" parent="StaticObstacles" unique_id=646267089 instance=ExtResource("7_84btc")]
+position = Vector2(480, 422)
+
+[node name="CautionSign2" parent="StaticObstacles" unique_id=704809034 instance=ExtResource("7_84btc")]
+position = Vector2(158, 425)
+
+[node name="mail_box" parent="StaticObstacles" unique_id=1206943739 instance=ExtResource("8_ike5v")]
+position = Vector2(480, 186)
+
+[node name="mail_box2" parent="StaticObstacles" unique_id=900185396 instance=ExtResource("8_ike5v")]
+position = Vector2(157, 72)
+
+[node name="LeftStreetLamp" parent="StaticObstacles" unique_id=637719745 instance=ExtResource("9_soq0l")]
+position = Vector2(156, 1168)
+
+[node name="street_lamp3" parent="StaticObstacles" unique_id=727269150 instance=ExtResource("10_ojjnn")]
+position = Vector2(482, 1167)
+
+[node name="LeftStreetLamp2" parent="StaticObstacles" unique_id=1475206227 instance=ExtResource("9_soq0l")]
+position = Vector2(156, 96)
+
+[node name="street_lamp4" parent="StaticObstacles" unique_id=1041007714 instance=ExtResource("10_ojjnn")]
+position = Vector2(482, 95)
+
+[node name="Pickups" type="Node2D" parent="." unique_id=1180673873]
+
+[node name="BuddhaHand" parent="Pickups" unique_id=880516284 instance=ExtResource("3_t6icv")]
+position = Vector2(396, 1161)
+
+[node name="Lemon" parent="Pickups" unique_id=1198433049 instance=ExtResource("8_84btc")]
+position = Vector2(254, 1078)
+
+[node name="Lime" parent="Pickups" unique_id=1046087337 instance=ExtResource("13_jmty8")]
+position = Vector2(254, 1162)
+
+[node name="Orange" parent="Pickups" unique_id=559488699 instance=ExtResource("14_1oeg1")]
+position = Vector2(256, 1246)
+
+[node name="Lemon2" parent="Pickups" unique_id=1875257564 instance=ExtResource("8_84btc")]
+position = Vector2(320, 798)
+
+[node name="Lime2" parent="Pickups" unique_id=1826252910 instance=ExtResource("13_jmty8")]
+position = Vector2(320, 882)
+
+[node name="Orange2" parent="Pickups" unique_id=1561591010 instance=ExtResource("14_1oeg1")]
+position = Vector2(322, 966)
+
+[node name="Lemon3" parent="Pickups" unique_id=1744782927 instance=ExtResource("8_84btc")]
+position = Vector2(387, 567)
+
+[node name="Lime3" parent="Pickups" unique_id=1055989897 instance=ExtResource("13_jmty8")]
+position = Vector2(387, 651)
+
+[node name="Orange3" parent="Pickups" unique_id=2057337382 instance=ExtResource("14_1oeg1")]
+position = Vector2(389, 735)

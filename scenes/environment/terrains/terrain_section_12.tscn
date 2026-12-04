@@ -3,6 +3,9 @@
 [ext_resource type="Script" uid="uid://lywjys4k3bhw" path="res://assets/scripts/levels/terrain_section.gd" id="1_rgi25"]
 [ext_resource type="Texture2D" uid="uid://btiklo76xwpmx" path="res://assets/art/tiles/tileset_1d.png" id="2_y1m0i"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_y1m0i"]
+size = Vector2(23, 1289)
+
 [node name="TerrainSection1" type="Node2D" unique_id=443707818]
 script = ExtResource("1_rgi25")
 
@@ -10,3 +13,27 @@ script = ExtResource("1_rgi25")
 z_index = -100
 position = Vector2(320, 640)
 texture = ExtResource("2_y1m0i")
+
+[node name="Border" type="StaticBody2D" parent="." unique_id=289466847]
+position = Vector2(12, 0)
+collision_layer = 32768
+collision_mask = 32768
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Border" unique_id=1309201860]
+position = Vector2(108, 634.5)
+shape = SubResource("RectangleShape2D_y1m0i")
+
+[node name="Border2" type="StaticBody2D" parent="." unique_id=519818620]
+position = Vector2(413, -1)
+collision_layer = 32768
+collision_mask = 32768
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Border2" unique_id=776238106]
+position = Vector2(108, 634.5)
+shape = SubResource("RectangleShape2D_y1m0i")
+
+[node name="MovingObstacles" type="Node2D" parent="." unique_id=586608499]
+
+[node name="Node2D2" type="Node2D" parent="." unique_id=1891495550]
+
+[node name="Node2D3" type="Node2D" parent="." unique_id=80923577]
