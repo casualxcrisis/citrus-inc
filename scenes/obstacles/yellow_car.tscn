@@ -7,8 +7,8 @@
 size = Vector2(51, 112)
 
 [node name="YellowCar" type="CharacterBody2D" unique_id=712886109 groups=["car"]]
-collision_layer = 4
-collision_mask = 4
+collision_layer = 256
+collision_mask = 256
 script = ExtResource("1_hd4dw")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1405853494]

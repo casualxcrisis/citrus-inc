@@ -146,6 +146,6 @@ shape = SubResource("RectangleShape2D_kps3k")
 debug_color = Color(0.93277764, 0.15270773, 0.5282647, 0.41960785)
 
 [node name="PedestrianTrigger" parent="." unique_id=1081678394 instance=ExtResource("4_bbtll")]
-position = Vector2(-650, 307)
+position = Vector2(-650, 336)
 
 [connection signal="body_entered" from="KilZone" to="." method="_on_kil_zone_body_entered"]

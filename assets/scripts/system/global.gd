@@ -17,6 +17,7 @@ var ped_bool = false
 
 #Score
 var fruit_score = 0
+var end_score = 0
 var lime = 10
 var lemon = 20
 var orange = 30

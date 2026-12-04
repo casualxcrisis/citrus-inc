@@ -25,6 +25,7 @@ func  _physics_process(delta: float) -> void:
 		Global.base_speed = 0
 		await get_tree().create_timer(1.3).timeout
 		%Explosion.visible = false
+		get_tree().change_scene_to_file.call_deferred("res://scenes/ui/game_over.tscn")
 	if Global.buddha_bool:
 		_buddha_buffer()
 	if Global.mult_bool:
@@ -92,6 +93,8 @@ func _on_animated_sprite_2d_animation_finished():
 func _buddha_buffer():
 	%HitArea.set_collision_layer_value(3, false)
 	%HitArea.set_collision_mask_value(3, false)
+	%HitArea.set_collision_layer_value(9, false)
+	%HitArea.set_collision_mask_value(9, false)
 	%BuddhaAnim.play("buddha_flash")
 	%BuddhaParticles.emitting = true
 	await get_tree().create_timer(10).timeout
@@ -100,6 +103,8 @@ func _buddha_buffer():
 	%BuddhaParticles.emitting = false
 	%HitArea.set_collision_layer_value(3, true)
 	%HitArea.set_collision_mask_value(3, true)
+	%HitArea.set_collision_layer_value(9, true)
+	%HitArea.set_collision_mask_value(9, true)
 	Global.buddha_bool = false 
 ##Sets timeout for how long the score multiplier is active
 func _mult_buffer():
