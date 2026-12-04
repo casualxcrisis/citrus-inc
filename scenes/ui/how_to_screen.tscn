@@ -8,6 +8,7 @@
 [ext_resource type="FontFile" uid="uid://cmdyooc2xiatl" path="res://assets/UI/GravityRegular5.ttf" id="4_owg06"]
 [ext_resource type="Texture2D" uid="uid://dxadsoybckhp3" path="res://assets/UI/light_brown_brackets.png" id="5_o0n3l"]
 [ext_resource type="Texture2D" uid="uid://bl37hx6fsidor" path="res://assets/art/car1.png" id="7_bistg"]
+[ext_resource type="Shader" uid="uid://dxtmsrujrl8vv" path="res://assets/shaders/crt.gdshader" id="8_kopjb"]
 [ext_resource type="Texture2D" uid="uid://csai6nts4jdpx" path="res://assets/art/obstacles/food_cart1.png" id="8_owg06"]
 [ext_resource type="Texture2D" uid="uid://chgabn0yolnqa" path="res://assets/art/obstacles/pothole1.png" id="9_kopjb"]
 [ext_resource type="Texture2D" uid="uid://bgbslpme8j21t" path="res://assets/art/player_sprite.png" id="10_0q3fl"]
@@ -20,6 +21,18 @@ bg_color = Color(1, 0.98039216, 0.50980395, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jo3ck"]
 bg_color = Color(1, 0.98039216, 0.50980395, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_0q3fl"]
+shader = ExtResource("8_kopjb")
+shader_parameter/curvature = 0.01200000057
+shader_parameter/corner_radius = 0.06
+shader_parameter/border_color = Color(0, 0, 0, 1)
+shader_parameter/scanlines = 0.35
+shader_parameter/scanline_size = 4.1630001027425
+shader_parameter/vignette = 0.35
+shader_parameter/brightness = 1.2070000335825
+shader_parameter/rgb_mask = false
+shader_parameter/mask_strength = 0.3
 
 [node name="HowToScreen" type="Node2D" unique_id=1066546384]
 script = ExtResource("1_6qd4b")
@@ -137,6 +150,19 @@ theme_override_constants/line_separation = 4
 theme_override_fonts/normal_font = ExtResource("4_owg06")
 theme_override_font_sizes/normal_font_size = 11
 text = "These are citrus fruits and powerups which add to your score and can help in sticky situations"
+metadata/_edit_use_anchors_ = true
+
+[node name="ColorRect2" type="ColorRect" parent="CanvasLayer" unique_id=461461281]
+material = SubResource("ShaderMaterial_0q3fl")
+anchors_preset = -1
+anchor_top = -0.25
+anchor_right = 1.0
+anchor_bottom = 1.8377049
+offset_top = -11.0
+offset_bottom = 87.5
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
 metadata/_edit_use_anchors_ = true
 
 [node name="Car1" type="Sprite2D" parent="." unique_id=1985757301]
