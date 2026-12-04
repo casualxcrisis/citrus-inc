@@ -25,6 +25,7 @@
 [node name="TerrainController" type="Node2D" unique_id=1321199440]
 script = ExtResource("1_htlx0")
 terrain_scenes = Array[PackedScene]([ExtResource("2_3luph"), ExtResource("3_ebl6n"), ExtResource("4_ikn0w"), ExtResource("5_7vx2b"), ExtResource("6_wv38n"), ExtResource("7_gl6gh"), ExtResource("8_71xlc"), ExtResource("9_a40hq"), ExtResource("10_f6dkp"), ExtResource("11_8dggy"), ExtResource("12_vsa8r"), ExtResource("13_67rs3"), ExtResource("14_miiks"), ExtResource("15_s12ak"), ExtResource("16_6r3b8"), ExtResource("17_j837d"), ExtResource("18_kidxm"), ExtResource("19_rpuv4"), ExtResource("20_8xtjx"), ExtResource("21_pfkcg")])
+num_terrain_blocks = 2
 
 [node name="SpeedUpTimer" type="Timer" parent="." unique_id=1197775942]
 unique_name_in_owner = true

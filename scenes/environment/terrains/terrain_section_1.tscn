@@ -2,6 +2,22 @@
 
 [ext_resource type="Script" uid="uid://lywjys4k3bhw" path="res://assets/scripts/levels/terrain_section.gd" id="1_2juy7"]
 [ext_resource type="Texture2D" uid="uid://dhphj2uwxnqwu" path="res://assets/art/tiles/tileset_1.png" id="3_7cnqw"]
+[ext_resource type="PackedScene" uid="uid://ditp3rcy41g6p" path="res://scenes/obstacles/right_street_lamp.tscn" id="5_p55eh"]
+[ext_resource type="PackedScene" uid="uid://cxhioekjgf8e0" path="res://scenes/pickups/buddha_hand.tscn" id="5_v5uc0"]
+[ext_resource type="PackedScene" uid="uid://dtgkfxti5hbcj" path="res://scenes/obstacles/blue_car.tscn" id="6_o83ve"]
+[ext_resource type="PackedScene" uid="uid://1o8x7aapfylo" path="res://scenes/obstacles/stop_sign.tscn" id="7_1kxlh"]
+[ext_resource type="PackedScene" uid="uid://b11cxsjkoe77o" path="res://scenes/obstacles/red_car.tscn" id="7_bfuwf"]
+[ext_resource type="PackedScene" uid="uid://cau6pxk24i2b8" path="res://scenes/obstacles/mail_box.tscn" id="8_2glol"]
+[ext_resource type="PackedScene" uid="uid://dhj8tnd0e81a3" path="res://scenes/obstacles/hotdog_cart.tscn" id="8_byhto"]
+[ext_resource type="PackedScene" uid="uid://bfu5o8nu4g5q4" path="res://scenes/pickups/lemon.tscn" id="9_byhto"]
+[ext_resource type="PackedScene" uid="uid://ban8y6arulvl1" path="res://scenes/obstacles/left_street_lamp.tscn" id="9_ev25d"]
+[ext_resource type="PackedScene" uid="uid://fp5s56vt6moc" path="res://scenes/obstacles/pothole.tscn" id="10_45vku"]
+[ext_resource type="PackedScene" uid="uid://c00mol5iwjisl" path="res://scenes/obstacles/trash_can.tscn" id="11_8e4hq"]
+[ext_resource type="PackedScene" uid="uid://q7b2da0rlp51" path="res://scenes/pickups/lime.tscn" id="13_2bbat"]
+[ext_resource type="PackedScene" uid="uid://dk535grgualkj" path="res://scenes/pickups/orange.tscn" id="15_pyi38"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kps3k"]
+size = Vector2(23, 1289)
 
 [node name="TerrainSection1" type="Node2D" unique_id=443707818]
 script = ExtResource("1_2juy7")
@@ -10,3 +26,110 @@ script = ExtResource("1_2juy7")
 z_index = -100
 position = Vector2(320, 640)
 texture = ExtResource("3_7cnqw")
+
+[node name="Border" type="StaticBody2D" parent="." unique_id=396182126]
+position = Vector2(12, 0)
+collision_layer = 32768
+collision_mask = 32768
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Border" unique_id=582315091]
+position = Vector2(108, 634.5)
+shape = SubResource("RectangleShape2D_kps3k")
+
+[node name="Border2" type="StaticBody2D" parent="." unique_id=216505714]
+position = Vector2(413, -1)
+collision_layer = 32768
+collision_mask = 32768
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Border2" unique_id=1426974802]
+position = Vector2(108, 634.5)
+shape = SubResource("RectangleShape2D_kps3k")
+
+[node name="MovingObstacles" type="Node2D" parent="." unique_id=203790856]
+
+[node name="RedCar2" parent="MovingObstacles" unique_id=712886109 instance=ExtResource("7_bfuwf")]
+position = Vector2(401, 112)
+
+[node name="BlueCar" parent="MovingObstacles" unique_id=658867225 instance=ExtResource("6_o83ve")]
+position = Vector2(232, 897)
+
+[node name="RedCar" parent="MovingObstacles" unique_id=2063893399 instance=ExtResource("7_bfuwf")]
+position = Vector2(226, 421)
+
+[node name="StaticObstacles" type="Node2D" parent="." unique_id=630129582]
+
+[node name="hotdog_cart" parent="StaticObstacles" unique_id=569065226 instance=ExtResource("8_byhto")]
+position = Vector2(410, 595)
+
+[node name="street_lamp" parent="StaticObstacles" unique_id=637719745 instance=ExtResource("5_p55eh")]
+position = Vector2(482, 883)
+
+[node name="StopSign" parent="StaticObstacles" unique_id=646267089 instance=ExtResource("7_1kxlh")]
+position = Vector2(479, 25)
+
+[node name="mail_box" parent="StaticObstacles" unique_id=1206943739 instance=ExtResource("8_2glol")]
+position = Vector2(158, 601)
+
+[node name="street_lamp2" parent="StaticObstacles" unique_id=1509978711 instance=ExtResource("5_p55eh")]
+position = Vector2(483, 188)
+
+[node name="LeftStreetLamp" parent="StaticObstacles" unique_id=1689662715 instance=ExtResource("9_ev25d")]
+position = Vector2(160, 192)
+
+[node name="LeftStreetLamp2" parent="StaticObstacles" unique_id=2086492045 instance=ExtResource("9_ev25d")]
+position = Vector2(157, 888)
+
+[node name="Pothole" parent="StaticObstacles" unique_id=1991561950 instance=ExtResource("10_45vku")]
+position = Vector2(284, 984)
+scale = Vector2(2.43, 2.43)
+
+[node name="Pothole2" parent="StaticObstacles" unique_id=463830598 instance=ExtResource("10_45vku")]
+position = Vector2(417, 817)
+scale = Vector2(2.43, 2.43)
+
+[node name="trash_can" parent="StaticObstacles" unique_id=731089628 instance=ExtResource("11_8e4hq")]
+position = Vector2(377, 600)
+
+[node name="hotdog_cart2" parent="StaticObstacles" unique_id=1116109407 instance=ExtResource("8_byhto")]
+position = Vector2(259, 234)
+
+[node name="Pickups" type="Node2D" parent="." unique_id=1147472590]
+
+[node name="BuddhaHand" parent="Pickups" unique_id=880516284 instance=ExtResource("5_v5uc0")]
+position = Vector2(232, 656)
+
+[node name="Lime" parent="Pickups" unique_id=1046087337 instance=ExtResource("13_2bbat")]
+position = Vector2(238, 1199)
+
+[node name="Lime2" parent="Pickups" unique_id=655212287 instance=ExtResource("13_2bbat")]
+position = Vector2(293, 1117)
+
+[node name="Lemon" parent="Pickups" unique_id=1198433049 instance=ExtResource("9_byhto")]
+position = Vector2(407, 947)
+
+[node name="Orange" parent="Pickups" unique_id=559488699 instance=ExtResource("15_pyi38")]
+position = Vector2(423, 691)
+
+[node name="Orange2" parent="Pickups" unique_id=503687028 instance=ExtResource("15_pyi38")]
+position = Vector2(347, 849)
+
+[node name="Lime3" parent="Pickups" unique_id=1039338789 instance=ExtResource("13_2bbat")]
+position = Vector2(345, 764)
+
+[node name="Orange3" parent="Pickups" unique_id=966221732 instance=ExtResource("15_pyi38")]
+position = Vector2(319, 602)
+
+[node name="Lime4" parent="Pickups" unique_id=1988486834 instance=ExtResource("13_2bbat")]
+position = Vector2(321, 510)
+
+[node name="Lemon2" parent="Pickups" unique_id=1368367067 instance=ExtResource("9_byhto")]
+position = Vector2(319, 406)
+
+[node name="Lemon3" parent="Pickups" unique_id=1674800864 instance=ExtResource("9_byhto")]
+position = Vector2(322, 317)
+
+[node name="Orange4" parent="Pickups" unique_id=243214841 instance=ExtResource("15_pyi38")]
+position = Vector2(391, 266)
+
+[node name="Orange5" parent="Pickups" unique_id=1974180963 instance=ExtResource("15_pyi38")]
+position = Vector2(391, 180)
