@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cpvb2tg3jhih4"]
+
+[ext_resource type="Script" uid="uid://lywjys4k3bhw" path="res://assets/scripts/levels/terrain_section.gd" id="1_62jj5"]
+[ext_resource type="Texture2D" uid="uid://cqpue5sylbadc" path="res://assets/art/tiles/tileset_2b.png" id="2_6r25p"]
+
+[node name="TerrainSection1" type="Node2D" unique_id=443707818]
+script = ExtResource("1_62jj5")
+
+[node name="Tileset1" type="Sprite2D" parent="." unique_id=1502253524]
+z_index = -100
+position = Vector2(320, 640)
+texture = ExtResource("2_6r25p")

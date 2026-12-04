@@ -2,10 +2,29 @@
 
 [ext_resource type="Script" uid="uid://dl07xo8wvlp8p" path="res://assets/scripts/system/terrain_controller.gd" id="1_htlx0"]
 [ext_resource type="PackedScene" uid="uid://d4fk6amuono7i" path="res://scenes/environment/terrains/terrain_section_1.tscn" id="2_3luph"]
+[ext_resource type="PackedScene" uid="uid://cr5dyd8seqgm4" path="res://scenes/environment/terrains/terrain_section_2.tscn" id="3_ebl6n"]
+[ext_resource type="PackedScene" uid="uid://cxtabpqrj5nr2" path="res://scenes/environment/terrains/terrain_section_3.tscn" id="4_ikn0w"]
+[ext_resource type="PackedScene" uid="uid://da05j7cmcf52" path="res://scenes/environment/terrains/terrain_section_4.tscn" id="5_7vx2b"]
+[ext_resource type="PackedScene" uid="uid://djq1nvogw7bjk" path="res://scenes/environment/terrains/terrain_section_5.tscn" id="6_wv38n"]
+[ext_resource type="PackedScene" uid="uid://ct81ime8nne5g" path="res://scenes/environment/terrains/terrain_section_6.tscn" id="7_gl6gh"]
+[ext_resource type="PackedScene" uid="uid://dayuow24juqkd" path="res://scenes/environment/terrains/terrain_section_7.tscn" id="8_71xlc"]
+[ext_resource type="PackedScene" uid="uid://cc61r87obgo5v" path="res://scenes/environment/terrains/terrain_section_8.tscn" id="9_a40hq"]
+[ext_resource type="PackedScene" uid="uid://dndvsbnt03otg" path="res://scenes/environment/terrains/terrain_section_9.tscn" id="10_f6dkp"]
+[ext_resource type="PackedScene" uid="uid://80dj2wxkoe2y" path="res://scenes/environment/terrains/terrain_section_10.tscn" id="11_8dggy"]
+[ext_resource type="PackedScene" uid="uid://u23gb5lbr1bc" path="res://scenes/environment/terrains/terrain_section_11.tscn" id="12_vsa8r"]
+[ext_resource type="PackedScene" uid="uid://drrvo6fmhptsa" path="res://scenes/environment/terrains/terrain_section_12.tscn" id="13_67rs3"]
+[ext_resource type="PackedScene" uid="uid://c4oddl78awbmc" path="res://scenes/environment/terrains/terrain_section_13.tscn" id="14_miiks"]
+[ext_resource type="PackedScene" uid="uid://bpxphd0om2nje" path="res://scenes/environment/terrains/terrain_section_14.tscn" id="15_s12ak"]
+[ext_resource type="PackedScene" uid="uid://vysinxvdacil" path="res://scenes/environment/terrains/terrain_section_15.tscn" id="16_6r3b8"]
+[ext_resource type="PackedScene" uid="uid://cpvb2tg3jhih4" path="res://scenes/environment/terrains/terrain_section_16.tscn" id="17_j837d"]
+[ext_resource type="PackedScene" uid="uid://c4nkvy2jv07p4" path="res://scenes/environment/terrains/terrain_section_17.tscn" id="18_kidxm"]
+[ext_resource type="PackedScene" uid="uid://dk1gd11xf6lwu" path="res://scenes/environment/terrains/terrain_section_18.tscn" id="19_rpuv4"]
+[ext_resource type="PackedScene" uid="uid://b4yj71n71c8an" path="res://scenes/environment/terrains/terrain_section_19.tscn" id="20_8xtjx"]
+[ext_resource type="PackedScene" uid="uid://4uu4tpd8a6tw" path="res://scenes/environment/terrains/terrain_section_20.tscn" id="21_pfkcg"]
 
 [node name="TerrainController" type="Node2D" unique_id=1321199440]
 script = ExtResource("1_htlx0")
-terrain_scenes = Array[PackedScene]([ExtResource("2_3luph")])
+terrain_scenes = Array[PackedScene]([ExtResource("2_3luph"), ExtResource("3_ebl6n"), ExtResource("4_ikn0w"), ExtResource("5_7vx2b"), ExtResource("6_wv38n"), ExtResource("7_gl6gh"), ExtResource("8_71xlc"), ExtResource("9_a40hq"), ExtResource("10_f6dkp"), ExtResource("11_8dggy"), ExtResource("12_vsa8r"), ExtResource("13_67rs3"), ExtResource("14_miiks"), ExtResource("15_s12ak"), ExtResource("16_6r3b8"), ExtResource("17_j837d"), ExtResource("18_kidxm"), ExtResource("19_rpuv4"), ExtResource("20_8xtjx"), ExtResource("21_pfkcg")])
 
 [node name="SpeedUpTimer" type="Timer" parent="." unique_id=1197775942]
 unique_name_in_owner = true

@@ -3,7 +3,7 @@ extends Node
 #Player Movement
 var base_speed = 95
 var base_accel = 3.0
-var terrain_speed = -300.0
+var terrain_speed = -250.0
 
 #camera shake
 var pothole_shake = false

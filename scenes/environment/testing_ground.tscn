@@ -5,7 +5,6 @@
 [ext_resource type="PackedScene" uid="uid://d2kmaid37p020" path="res://scenes/player/mouse_player.tscn" id="2_vpoes"]
 [ext_resource type="Script" uid="uid://c61387bllj1yg" path="res://assets/scripts/system/player_cam.gd" id="4_6isrq"]
 [ext_resource type="PackedScene" uid="uid://c25nv1c1clthu" path="res://scenes/environment/terrains/terrain_controller.tscn" id="5_380s4"]
-[ext_resource type="PackedScene" uid="uid://fp5s56vt6moc" path="res://scenes/obstacles/pothole.tscn" id="5_teywi"]
 [ext_resource type="FontFile" uid="uid://dqm0auf56xh1w" path="res://assets/UI/GravityBold8.ttf" id="6_jpf7c"]
 [ext_resource type="Script" uid="uid://6lk1tsyfipd8" path="res://assets/scripts/system/score_label.gd" id="7_0qc58"]
 
@@ -35,9 +34,6 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 metadata/_edit_use_anchors_ = true
-
-[node name="Pothole" parent="." unique_id=1991561950 instance=ExtResource("5_teywi")]
-position = Vector2(325, -326)
 
 [node name="TerrainController" parent="." unique_id=1321199440 instance=ExtResource("5_380s4")]
 
