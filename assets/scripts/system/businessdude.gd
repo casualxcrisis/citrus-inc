@@ -5,8 +5,10 @@ func _ready() -> void:
 
 func _process(delta: float) -> void:
 	if Global.ped_bool:
-		velocity.x = 250
+		velocity.x = 160
 		move_and_slide()
+		await get_tree().create_timer(3).timeout
+		Global.ped_bool = false
 		
 		
 		

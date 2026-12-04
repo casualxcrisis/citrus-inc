@@ -17,8 +17,14 @@ func  _physics_process(delta: float) -> void:
 	velocity = vel * Global.base_accel
 	velocity.y = 0
 	if Global.car_bool:
+		%AnimatedSprite2D.visible = false
+		%CPUParticles2D.emitting = false
+		%Explosion.visible = true
+		%Explosion.play("death")
 		Global.base_accel = 0.0
 		Global.base_speed = 0
+		await get_tree().create_timer(1.3).timeout
+		%Explosion.visible = false
 	if Global.buddha_bool:
 		_buddha_buffer()
 	if Global.mult_bool:
@@ -49,6 +55,8 @@ func  _physics_process(delta: float) -> void:
 				particle_piviot, 
 				"global_rotation_degrees", 
 				sign(vel.x) * 20.0, 0.4)
+				
+				
 			
 	else:
 		if anim_player.animation != "turn-finish" and anim_player.animation != "idle":
@@ -175,5 +183,6 @@ func _on_pick_up_area_body_entered(body: Node2D) -> void:
 		body.queue_free()
 		print(Global.buddha_bool)
 	elif body.is_in_group("score_mult"):
+		%ScoreMult.play()
 		Global.mult_bool = true
 		body.queue_free()

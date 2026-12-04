@@ -2,7 +2,9 @@
 
 [ext_resource type="Script" uid="uid://lywjys4k3bhw" path="res://assets/scripts/levels/terrain_section.gd" id="1_2juy7"]
 [ext_resource type="Texture2D" uid="uid://dhphj2uwxnqwu" path="res://assets/art/tiles/tileset_1.png" id="3_7cnqw"]
+[ext_resource type="PackedScene" uid="uid://bhmbkxvese7el" path="res://scenes/pickups/score_mult.tscn" id="5_p55eh"]
 [ext_resource type="PackedScene" uid="uid://cxhioekjgf8e0" path="res://scenes/pickups/buddha_hand.tscn" id="5_v5uc0"]
+[ext_resource type="PackedScene" uid="uid://dtgkfxti5hbcj" path="res://scenes/obstacles/blue_car.tscn" id="6_o83ve"]
 [ext_resource type="PackedScene" uid="uid://iqpocu10yp6f" path="res://scenes/obstacles/businessdude.tscn" id="6_v5uc0"]
 
 [node name="TerrainSection1" type="Node2D" unique_id=443707818]
@@ -18,3 +20,9 @@ position = Vector2(407, 781)
 
 [node name="BusinessDude" parent="." unique_id=911850586 instance=ExtResource("6_v5uc0")]
 position = Vector2(0, 20)
+
+[node name="StaticBody2D" parent="." unique_id=863213344 instance=ExtResource("5_p55eh")]
+position = Vector2(245, 555)
+
+[node name="YellowCar" parent="." unique_id=712886109 instance=ExtResource("6_o83ve")]
+position = Vector2(395, 521)

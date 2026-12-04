@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://d2kmaid37p020"]
 
 [ext_resource type="Script" uid="uid://btsj6reuh657e" path="res://assets/scripts/player/mouse_player.gd" id="1_f33fw"]
+[ext_resource type="Texture2D" uid="uid://b7vsing5fbhsm" path="res://assets/art/explosion-b.png" id="2_2enb7"]
 [ext_resource type="Texture2D" uid="uid://b17ky6to7c1wv" path="res://assets/art/player-Sheet.png" id="2_f33fw"]
 [ext_resource type="AudioStream" uid="uid://j8abj1ulv5pp" path="res://assets/soundfx/fruitpickup.wav" id="3_cisf6"]
 [ext_resource type="AudioStream" uid="uid://l0uknt8r562m" path="res://assets/soundfx/carcrash.wav" id="3_s1xe2"]
@@ -8,6 +9,7 @@
 [ext_resource type="AudioStream" uid="uid://b5cy2c7x6r243" path="res://assets/soundfx/budda_aura.wav" id="5_4ur07"]
 [ext_resource type="AudioStream" uid="uid://di56rwfyp2y3f" path="res://assets/soundfx/pedhit.wav" id="6_4ur07"]
 [ext_resource type="AudioStream" uid="uid://lcba0yim2e4i" path="res://assets/soundfx/obsthit.wav" id="6_mblnd"]
+[ext_resource type="AudioStream" uid="uid://b5hg3o8xu4f1f" path="res://assets/soundfx/317731__jalastram__sfx_pickup_38.wav" id="7_xevv7"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0yd1l"]
 size = Vector2(25, 10)
@@ -203,6 +205,98 @@ _data = {
 &"buddha_flash": SubResource("Animation_4ur07")
 }
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_1vyvm"]
+atlas = ExtResource("2_2enb7")
+region = Rect2(80, 0, 80, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_077kw"]
+atlas = ExtResource("2_2enb7")
+region = Rect2(160, 0, 80, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xp7bc"]
+atlas = ExtResource("2_2enb7")
+region = Rect2(240, 0, 80, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tsge7"]
+atlas = ExtResource("2_2enb7")
+region = Rect2(320, 0, 80, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o3k6n"]
+atlas = ExtResource("2_2enb7")
+region = Rect2(400, 0, 80, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o8w3n"]
+atlas = ExtResource("2_2enb7")
+region = Rect2(480, 0, 80, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s2uxx"]
+atlas = ExtResource("2_2enb7")
+region = Rect2(560, 0, 80, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6afmq"]
+atlas = ExtResource("2_2enb7")
+region = Rect2(640, 0, 80, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rxmy6"]
+atlas = ExtResource("2_2enb7")
+region = Rect2(720, 0, 80, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cx7bg"]
+atlas = ExtResource("2_2enb7")
+region = Rect2(800, 0, 80, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3yki4"]
+atlas = ExtResource("2_2enb7")
+region = Rect2(880, 0, 80, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lqedn"]
+atlas = ExtResource("2_2enb7")
+region = Rect2(960, 0, 80, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0yd1l"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1vyvm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_077kw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xp7bc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tsge7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o3k6n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o8w3n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s2uxx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6afmq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rxmy6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cx7bg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3yki4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lqedn")
+}],
+"loop": 1,
+"name": &"death",
+"speed": 10.0
+}]
+
 [node name="MousePlayer" type="CharacterBody2D" unique_id=2094407848 groups=["player"]]
 script = ExtResource("1_f33fw")
 
@@ -211,8 +305,9 @@ position = Vector2(0, 21)
 shape = SubResource("RectangleShape2D_0yd1l")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1644740577]
+unique_name_in_owner = true
 sprite_frames = SubResource("SpriteFrames_ra2i3")
-animation = &"turn-finish"
+animation = &"idle"
 autoplay = "idle"
 
 [node name="Blood" type="CPUParticles2D" parent="." unique_id=1039969224]
@@ -261,6 +356,7 @@ volume_db = -19.439
 [node name="Piviot" type="Node2D" parent="." unique_id=978179440]
 
 [node name="CPUParticles2D" type="CPUParticles2D" parent="Piviot" unique_id=2096362858]
+unique_name_in_owner = true
 position = Vector2(0, 27)
 amount = 16
 lifetime = 0.19
@@ -299,6 +395,7 @@ stream = ExtResource("3_s1xe2")
 
 [node name="ScoreMult" type="AudioStreamPlayer2D" parent="." unique_id=275535189]
 unique_name_in_owner = true
+stream = ExtResource("7_xevv7")
 
 [node name="GameOverChime" type="AudioStreamPlayer2D" parent="." unique_id=744444331]
 unique_name_in_owner = true
@@ -327,6 +424,14 @@ gravity = Vector2(0, 0)
 scale_amount_min = 0.6
 scale_amount_max = 2.75
 color = Color(1, 1, 0.13725491, 1)
+
+[node name="Explosion" type="AnimatedSprite2D" parent="." unique_id=749966747]
+unique_name_in_owner = true
+visible = false
+sprite_frames = SubResource("SpriteFrames_0yd1l")
+animation = &"death"
+frame = 10
+frame_progress = 0.31766367
 
 [connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_animation_finished"]
 [connection signal="area_entered" from="HitArea" to="." method="_on_hit_area_area_entered"]
